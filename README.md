@@ -10,9 +10,6 @@ I enjoy building intelligent systems that solve real-world problems, exploring a
 - 🔬 Interested in healthcare AI, Explainable AI and applied research
 - 🌱 Currently strengthening my problem-solving and DSA skills
 
----
-
-## 🛠️ Tech Stack
 
 ## 🛠️ Tech Stack
 
