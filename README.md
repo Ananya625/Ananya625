@@ -66,13 +66,16 @@ A quantum-safe security framework combining Quantum Key Distribution and Post-Qu
 
 ## 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
+<div align="center">
 
-![Followers](https://img.shields.io/github/followers/ananya625?style=flat-square&logo=github&label=Followers)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ananya625&theme=radical&hide_border=true&background=0D1117)](https://github.com/ananya625)
 
-![Repositories](https://img.shields.io/badge/GitHub-Explore%20My%20Repositories-181717?style=flat-square&logo=github)
+<br/>
 
-[View my GitHub activity and contributions](https://github.com/ananya625)
+[![Ananya's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ananya625&bg_color=0D1117&color=E879F9&line=A855F7&point=FFFFFF&area=true&hide_border=true)](https://github.com/ananya625)
+
+</div>
+
 
 
 ## 🤝 Connect With me&#x20;
