@@ -14,13 +14,24 @@ I enjoy building intelligent systems that solve real-world problems, exploring a
 
 ## 🛠️ Tech Stack
 
+## 🛠️ Tech Stack
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 
 
 
 
 
-\
+
+
 
 
 ---
@@ -54,19 +65,13 @@ A quantum-safe security framework combining Quantum Key Distribution and Post-Qu
 ---
 
 ## 📊 GitHub Statistics
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ananya625&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
 
-\<div align="center">
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ananya625&layout=compact&theme=github_dark&hide_border=true)
 
-
-
-
-
-\</div>
-
----
 
 ## 🤝 Connect With me&#x20;
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ananya625)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/ananya-patil-a-923367354)
 
-**Always curious. Always building. Always learning.** 🚀
+**learning.building** 🚀
